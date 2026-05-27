@@ -1,0 +1,35 @@
+{
+  "name": "docscan-document-intelligence",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "predev": "powershell -NoProfile -ExecutionPolicy Bypass -File ..\\..\\scripts\\free-port.ps1 -Port 3014",
+    "dev": "next dev --hostname 127.0.0.1 --port 3014",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 3014",
+    "lint": "next lint --dir src",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "framer-motion": "^11.18.2",
+    "lucide-react": "^0.469.0",
+    "next": "14.2.23",
+    "pdfjs-dist": "^4.10.38",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tailwind-merge": "^2.6.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.10",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "14.2.23",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.2"
+  }
+}
